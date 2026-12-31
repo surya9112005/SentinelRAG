@@ -61,13 +61,7 @@ in the `CONFIG` blocks / `.env`:
 | `YOUR_GEMINI_API_KEY` | Google Gemini API key |
 
 > **Rotate previously exposed credentials** (HF tokens, Neo4j Aura password,
-> Gemini keys) — they were public in the original fork before scrubbing.
-
-## Provenance
-
-Previously hosted as a fork of
-[Amulya-Saibewar/SentinelRAG](https://github.com/Amulya-Saibewar/SentinelRAG)
-and re-uploaded here as a standalone repository (no fork badge).
+> Gemini keys) — they were exposed before scrubbing.
 
 ## Disclaimer
 
